@@ -1,0 +1,22 @@
+{
+  "name": "@neo/desktop",
+  "private": true,
+  "version": "1.0.0",
+  "main": "dist/main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w @neo/web\" \"wait-on http://localhost:5173 && npm run build && electron .\"",
+    "build": "tsc",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "systeminformation": "^5.27.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "concurrently": "^9.1.2",
+    "electron": "^36.3.1",
+    "typescript": "^5.8.3",
+    "wait-on": "^8.0.3"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "neo-os-final-advanced",
+  "private": true,
+  "version": "2.0.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "install:all": "npm install",
+    "dev": "concurrently \"npm run dev -w @neo/api\" \"npm run dev -w @neo/web\"",
+    "build": "npm run build -w @neo/api && npm run build -w @neo/web && npm run build -w @neo/desktop",
+    "start": "npm run start -w @neo/api",
+    "dev:desktop": "npm run dev -w @neo/desktop",
+    "desktop": "npm run start -w @neo/desktop"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

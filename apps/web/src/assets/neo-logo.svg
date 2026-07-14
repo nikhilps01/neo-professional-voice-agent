@@ -1,0 +1,23 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="core" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(80 70) rotate(90) scale(72)">
+      <stop stop-color="#D9FBFF"/>
+      <stop offset="0.26" stop-color="#42E8FF"/>
+      <stop offset="0.63" stop-color="#0788FF"/>
+      <stop offset="1" stop-color="#04233D"/>
+    </radialGradient>
+    <linearGradient id="n" x1="43" y1="45" x2="119" y2="118" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white"/>
+      <stop offset="1" stop-color="#7CEEFF"/>
+    </linearGradient>
+    <filter id="glow" x="-40" y="-40" width="240" height="240" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <circle cx="80" cy="80" r="67" stroke="#10DFFF" stroke-width="2" opacity=".42"/>
+  <circle cx="80" cy="80" r="57" fill="#021522" stroke="#39E8FF" stroke-width="3" filter="url(#glow)"/>
+  <circle cx="80" cy="80" r="48" fill="url(#core)" opacity=".34"/>
+  <path d="M48 111V49H59L101 93V49H113V111H102L60 67V111H48Z" fill="url(#n)"/>
+  <circle cx="80" cy="80" r="72" stroke="#37E5FF" stroke-dasharray="2 8" opacity=".58"/>
+</svg>
